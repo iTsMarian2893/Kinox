@@ -1,0 +1,4 @@
+KINOX source baseline: KINOX_Episode_Preview_On_Demand_Fix(2).html
+Uploaded by user in this conversation.
+Baseline imported into Tauri desktop project on 2026-12-27.
+The original uploaded HTML remains unchanged outside this project.
